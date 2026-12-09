@@ -1,20 +1,20 @@
 {
-  "name": "python_amazon_ad_api",
-  "package": "python-amazon-ad-api",
-  "version": "1.0.0",
-  "title": "مكتبة python_amazon_ad_api — مكتبة ad_api للغة APL للغة APL",
-  "description": "مكتبة ad_api للغة APL. كلمات عربية للغة APL تلف حزمة ad_api.",
-  "entry": "python_amazon_ad_api_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "python-amazon-ad-api"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "python_amazon_ad_api"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-python_amazon_ad_api"
+ "name": "python_amazon_ad_api",
+ "package": "python-amazon-ad-api",
+ "version": "1.0.0",
+ "title": "مكتبة python_amazon_ad_api للغة APL",
+ "description": "مكتبة ad_api للغة APL. كلمات عربية للغة APL تلف حزمة ad_api.",
+ "entry": "python_amazon_ad_api_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "python-amazon-ad-api"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "python_amazon_ad_api"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-python_amazon_ad_api"
 }
